@@ -2,7 +2,7 @@ import datetime
                     
 class SistemLogistik:
     def __init__(self, id_resi: str):
-        # Inisialisasi awal sistem
+       
         self.id_resi = id_resi
         self.state = "BELUM_BAYAR"
         self.berat_paket = 0.0
